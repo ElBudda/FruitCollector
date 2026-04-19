@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Unity\\FruitCollector-main\\FruitCollector-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{50E0E10A-03DB-A4B1-8738-CD73BDF4D6F5}|Assembly-CSharp.csproj|d:\\unity\\fruitcollector-main\\fruitcollector-main\\assets\\fruitcollector\\scripts\\save\\savegameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50E0E10A-03DB-A4B1-8738-CD73BDF4D6F5}|Assembly-CSharp.csproj|solutionrelative:assets\\fruitcollector\\scripts\\save\\savegameservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E0E10A-03DB-A4B1-8738-CD73BDF4D6F5}|Assembly-CSharp.csproj|d:\\unity\\fruitcollector-main\\fruitcollector-main\\assets\\fruitcollector\\scripts\\spawn\\selector\\fruitselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50E0E10A-03DB-A4B1-8738-CD73BDF4D6F5}|Assembly-CSharp.csproj|solutionrelative:assets\\fruitcollector\\scripts\\spawn\\selector\\fruitselector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E0E10A-03DB-A4B1-8738-CD73BDF4D6F5}|Assembly-CSharp.csproj|d:\\unity\\fruitcollector-main\\fruitcollector-main\\assets\\fruitcollector\\scripts\\save\\gamesavedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50E0E10A-03DB-A4B1-8738-CD73BDF4D6F5}|Assembly-CSharp.csproj|solutionrelative:assets\\fruitcollector\\scripts\\save\\gamesavedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{50E0E10A-03DB-A4B1-8738-CD73BDF4D6F5}|Assembly-CSharp.csproj|d:\\unity\\fruitcollector-main\\fruitcollector-main\\assets\\fruitcollector\\scripts\\player\\playerinteractioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{50E0E10A-03DB-A4B1-8738-CD73BDF4D6F5}|Assembly-CSharp.csproj|solutionrelative:assets\\fruitcollector\\scripts\\player\\playerinteractioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FruitSelector.cs",
+              "DocumentMoniker": "D:\\Unity\\FruitCollector-main\\FruitCollector-main\\Assets\\FruitCollector\\Scripts\\Spawn\\Selector\\FruitSelector.cs",
+              "RelativeDocumentMoniker": "Assets\\FruitCollector\\Scripts\\Spawn\\Selector\\FruitSelector.cs",
+              "ToolTip": "D:\\Unity\\FruitCollector-main\\FruitCollector-main\\Assets\\FruitCollector\\Scripts\\Spawn\\Selector\\FruitSelector.cs",
+              "RelativeToolTip": "Assets\\FruitCollector\\Scripts\\Spawn\\Selector\\FruitSelector.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T20:55:15.814Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SaveGameService.cs",
+              "DocumentMoniker": "D:\\Unity\\FruitCollector-main\\FruitCollector-main\\Assets\\FruitCollector\\Scripts\\Save\\SaveGameService.cs",
+              "RelativeDocumentMoniker": "Assets\\FruitCollector\\Scripts\\Save\\SaveGameService.cs",
+              "ToolTip": "D:\\Unity\\FruitCollector-main\\FruitCollector-main\\Assets\\FruitCollector\\Scripts\\Save\\SaveGameService.cs",
+              "RelativeToolTip": "Assets\\FruitCollector\\Scripts\\Save\\SaveGameService.cs",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAcwMIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T20:25:48.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlayerInteractionController.cs",
+              "DocumentMoniker": "D:\\Unity\\FruitCollector-main\\FruitCollector-main\\Assets\\FruitCollector\\Scripts\\Player\\PlayerInteractionController.cs",
+              "RelativeDocumentMoniker": "Assets\\FruitCollector\\Scripts\\Player\\PlayerInteractionController.cs",
+              "ToolTip": "D:\\Unity\\FruitCollector-main\\FruitCollector-main\\Assets\\FruitCollector\\Scripts\\Player\\PlayerInteractionController.cs",
+              "RelativeToolTip": "Assets\\FruitCollector\\Scripts\\Player\\PlayerInteractionController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T20:21:37.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameSaveData.cs",
+              "DocumentMoniker": "D:\\Unity\\FruitCollector-main\\FruitCollector-main\\Assets\\FruitCollector\\Scripts\\Save\\GameSaveData.cs",
+              "RelativeDocumentMoniker": "Assets\\FruitCollector\\Scripts\\Save\\GameSaveData.cs",
+              "ToolTip": "D:\\Unity\\FruitCollector-main\\FruitCollector-main\\Assets\\FruitCollector\\Scripts\\Save\\GameSaveData.cs",
+              "RelativeToolTip": "Assets\\FruitCollector\\Scripts\\Save\\GameSaveData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T20:20:00.792Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
